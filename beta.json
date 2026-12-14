@@ -1,15 +1,15 @@
 {
-  "version": "0.2.16",
-  "notes": "Reliquary now looks for an update as soon as it has been left alone for five minutes, and every ten minutes after that, so new versions arrive sooner.",
-  "pub_date": "2026-11-10T22:04:51Z",
+  "version": "0.2.17",
+  "notes": "Commander brackets follow the new beta update: 1 Exhibition, 2 Battlecruiser, 3 Clash, 4 High-Power, 5 Unlimited. Game Changers count in steps (1\u20133, 4\u20136, 7 or more), the new Permanent Fast Mana cards keep a deck out of Bracket 3, and mass land denial and extra turns count again. Scanned cards can now be put back in the Card Drawer: if the drawer was emptied, Scan Cards says how many cards aren't in it any more and puts them back with one click.",
+  "pub_date": "2026-12-14T18:15:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVDhEd01CV1NDNW9MMmpPWEZ2OVhVMVF4eVg1RTZ1NFVyd0NFT3VMQmhEcUN4V2pTSnpib0xlZnVsaTg2VDZ5UVFwS0ZpZzJ1YzdmSkFIdzluUDZuSDVScWluQzNxOVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzQ4MTExCWZpbGU6UmVsaXF1YXJ5LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTYKSTB0d0FWV3QvWTVrdndZcWp3L3ZUOC9DK1B0OUVkVldVby9iMm9Fdys1QVNTK2RhQWNyZ1ZrYUxJWVErRzFjOWxCQlpqMUtmMmhFcHdETlQ0emhwRGc9PQo=",
-      "url": "https://github.com/deltamade/reliquary-releases/releases/download/v0.2.16/Reliquary_0.2.16_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVDhEd01CV1NDNXBRem9mbFU0VXRTa2kzR2F4VitYU054ZHVXSGRySGhTR2FGS042dm5zMTY1aEVvZS8zRzhxK3NJY1ZvaldZSmIzNlBUY1RLSmIrbHlzK1BZQmhUY1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjcxODg1CWZpbGU6UmVsaXF1YXJ5LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTcKcDg5VkhRV3p3TWs1cktlWkxNV3h5YVZzSmRMVEhaWTNJUFJtMWgrVEtaMWNyZkdTWUVMb1VCL1hkRHozSTMrQ3VraGRXYUgyYk9HcFp4aDFhd0V4QXc9PQo=",
+      "url": "https://github.com/deltamade/reliquary-releases/releases/download/v0.2.17/Reliquary_0.2.17_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVDhEd01CV1NDNW1zTXpxMVJsVmhmeDNrdFdyZFlFS2RBZVhCMVQwblRnQWJzZmtPOXZacUlpaWpGVWoxWG1kLzVYS0pEZnd5dm80eXVoTEoyVVhESWtaTzJJbU5VakE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzQ4MjkwCWZpbGU6UmVsaXF1YXJ5XzAuMi4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjE2CnRRR0xOT1F0aHBhc1l0cDhSRy9MR1VyZ2hxQzRnZzRPOXhPY0I2dmYyaTJ0SWtvMXB0b1U1YnYyM2xtc1JqNzB4c25nTzR3d1ZwbXdGcVUrVG8zUEJ3PT0K",
-      "url": "https://github.com/deltamade/reliquary-releases/releases/download/v0.2.16/Reliquary_0.2.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVDhEd01CV1NDNWlHczlyRW1XUkYzVis0OUVxR0s3TTFnTmQ2dS9Fc0c3QU9EMnBENVozMitXNCt3RGlDblRqeDQrVWtRTjRqSXpHQVhQVy9tOGNteGFlSDc1RVQ5Nnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjcyMTA1CWZpbGU6UmVsaXF1YXJ5XzAuMi4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjE3Ck5zcGE2eTFFZmcyVGs2UkswVE9BS3ZvZ2hTbDh1OWdUSVdybHBGZDRPSXlyd2F1TlNoNkZoaTY0MVlvMTIxNDVleGZTRGgwSEVhenViV0pFSUZIdkNRPT0K",
+      "url": "https://github.com/deltamade/reliquary-releases/releases/download/v0.2.17/Reliquary_0.2.17_x64-setup.exe"
     }
   }
 }
